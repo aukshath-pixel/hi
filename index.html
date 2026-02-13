@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #ffe6e6;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #d6336c;
+        }
+
+        #letter {
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff0f5;
+            border: 2px solid #d6336c;
+            border-radius: 10px;
+            display: none;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        button {
+            background-color: #d6336c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a5274c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to bubu's Love Letter</h1>
+    <p>Click the button below to reveal your love letter:</p>
+    <button onclick="showLetter()">Open Love Letter</button>
+
+    <div id="letter">
+        <h2>Dear valentine baby,</h2>
+        <p>
+           I was asked myself, have i really made your heart filled with love ...... and then i realised how stupid of a question this is because you are literally my reason to celebrate everything with and show all of my love towards . 
+My love , in this special day i want u to know that i love you so much , and you are my valentine baby for the rest of my life , i promise u that i will fill u with love ever 14th of feb, actually everyday i will . 
+Im sorry for the times i haven't done what you expected , or have fallen short of ur expectations , but i just want u to know im trying my best to show u how i feel 
+        </p>
+        <p>Forever yours, 💖</p>
+    </div>
+
+    <script>
+        function showLetter() {
+            const letterDiv = document.getElementById('letter');
+            if (letterDiv.style.display === 'none') {
+                letterDiv.style.display = 'block';
+            } else {
+                letterDiv.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+</html>
